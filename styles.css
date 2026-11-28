@@ -69,9 +69,19 @@ p { margin: 0; }
 }
 
 .marca {
-  font-size: 1.55rem;
+  display: block;
+  width: clamp(4rem, 6.4vw, 5.5rem);
+  flex: 0 0 auto;
   text-decoration: none;
-  letter-spacing: 0.01em;
+  line-height: 0;
+}
+
+.marca img {
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: contain;
+  border-radius: 50%;
+  filter: drop-shadow(0 2px 6px rgba(22, 14, 9, 0.28));
 }
 
 .cabecera nav { display: flex; gap: 1.75rem; }
