@@ -334,6 +334,7 @@ p { margin: 0; }
 .vela--juan-dinero { --tinte: 37, 42, 27; }
 .vela--talisman { --tinte: 54, 32, 23; }
 .vela--santisima { --tinte: 49, 30, 36; }
+.vela--ritual-12-meses-abundancia { --tinte: 40, 44, 26; }
 .vela--preparados { --tinte: 39, 43, 30; }
 
 @media (max-width: 900px) {
