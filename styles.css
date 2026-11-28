@@ -420,6 +420,13 @@ p { margin: 0; }
   .pie__dentro { grid-template-columns: 1fr; }
 }
 
+@media (max-width: 360px) {
+  .marca { font-size: 1rem; }
+  .marca img { width: 2.5rem; }
+  .cabecera nav { gap: 0.4rem; }
+  .cabecera nav a { font-size: 0.75rem; }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   .boton, .cabecera nav a, .pie a { transition: none; }
